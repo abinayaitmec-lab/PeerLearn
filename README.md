@@ -1,4 +1,4 @@
-# CoLearn
+# PeerLearn
 
 Flutter app for peer teaching and learning sessions.
 
